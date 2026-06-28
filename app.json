@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Sistem Jadwal Kuliah",
+    "slug": "tugas2prakpemmob",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1a73e8"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a73e8"
+      }
+    },
+    "sdkVersion": "54.0.0"
+  }
+}
